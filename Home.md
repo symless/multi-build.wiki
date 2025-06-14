@@ -1,3 +1,3 @@
-Welcome to the multi-build wiki!
+Welcome to the Multi-Build wiki!
 
 [[Contributing]]
